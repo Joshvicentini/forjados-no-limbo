@@ -1,0 +1,244 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import 'quill/dist/quill.snow.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dnd-dark-bg: #1a1a1a;
+  --dnd-card-bg: #242527;
+  --dnd-surface: #2a2c2e;
+  --dnd-border: #3a3c3e;
+  --dnd-text-primary: #ffffff;
+  --dnd-text-secondary: #b8b9ba;
+  --dnd-accent: #c53131;
+  --dnd-accent-hover: #a82828;
+  --dnd-gold: #bb8a47;
+  --dnd-success: #52c41a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Segoe UI', 'Helvetica Neue', sans-serif;
+  background-color: var(--dnd-dark-bg);
+  color: var(--dnd-text-primary);
+}
+
+html, body {
+  height: 100%;
+}
+
+// Material overrides for dark theme
+.mat-mdc-card {
+  background-color: var(--dnd-card-bg) !important;
+  color: var(--dnd-text-primary) !important;
+  border: 1px solid var(--dnd-border) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  border-radius: 8px !important;
+}
+
+// Card titles and content
+.mat-mdc-card-title,
+.mat-mdc-card-header,
+.mat-mdc-card-content,
+.mat-mdc-card-subtitle {
+  color: var(--dnd-text-primary) !important;
+}
+
+// All headings
+h1, h2, h3, h4, h5, h6 {
+  color: var(--dnd-text-primary) !important;
+}
+
+// Paragraphs and divs inside cards
+.mat-mdc-card p,
+.mat-mdc-card div {
+  color: var(--dnd-text-primary) !important;
+}
+
+// Labels
+label {
+  color: var(--dnd-text-primary) !important;
+}
+
+.mat-toolbar {
+  background-color: var(--dnd-surface) !important;
+  color: var(--dnd-text-primary) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--dnd-border);
+}
+
+.mat-mdc-button, .mat-mdc-raised-button {
+  border-radius: 6px !important;
+  color: var(--dnd-text-primary) !important;
+}
+
+.mat-mdc-raised-button.mat-primary {
+  background-color: var(--dnd-accent) !important;
+  color: white !important;
+  
+  &:hover {
+    background-color: var(--dnd-accent-hover) !important;
+  }
+}
+
+// Regular buttons
+.mat-mdc-button:not(.mat-mdc-button-disabled) {
+  color: var(--dnd-text-primary) !important;
+}
+
+// Icon buttons
+.mat-mdc-icon-button {
+  color: var(--dnd-text-primary) !important;
+}
+
+// Table elements
+table {
+  color: var(--dnd-text-primary) !important;
+  
+  th, td {
+    color: var(--dnd-text-primary) !important;
+  }
+}
+
+.mat-mdc-form-field {
+  .mat-mdc-text-field-wrapper {
+    background-color: var(--dnd-surface) !important;
+  }
+  
+  .mat-mdc-input-element {
+    color: var(--dnd-text-primary) !important;
+  }
+  
+  .mat-mdc-form-field-label {
+    color: var(--dnd-text-secondary) !important;
+  }
+
+  // Float label colors
+  .mdc-floating-label {
+    color: var(--dnd-text-secondary) !important;
+  }
+
+  // Outline color
+  .mdc-notched-outline__leading,
+  .mdc-notched-outline__notch,
+  .mdc-notched-outline__trailing {
+    border-color: var(--dnd-border) !important;
+  }
+
+  // Focus state
+  &.mat-focused {
+    .mdc-notched-outline__leading,
+    .mdc-notched-outline__notch,
+    .mdc-notched-outline__trailing {
+      border-color: var(--dnd-accent) !important;
+    }
+
+    .mdc-floating-label {
+      color: var(--dnd-accent) !important;
+    }
+  }
+}
+
+// Text area
+textarea.mat-mdc-input-element {
+  color: var(--dnd-text-primary) !important;
+}
+
+// Input placeholders
+.mat-mdc-input-element::placeholder {
+  color: var(--dnd-text-secondary) !important;
+  opacity: 0.7;
+}
+
+.mat-drawer {
+  background-color: var(--dnd-surface) !important;
+  color: var(--dnd-text-primary) !important;
+  border-right: 1px solid var(--dnd-border) !important;
+}
+
+.mat-drawer-container {
+  background-color: var(--dnd-dark-bg) !important;
+  color: var(--dnd-text-primary) !important;
+}
+
+// Scrollbar styling
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dnd-dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--dnd-border);
+  border-radius: 5px;
+  
+  &:hover {
+    background: #4a4c4e;
+  }
+}
+
+// Quill editor dark theme
+.ql-toolbar.ql-snow {
+  background-color: var(--dnd-surface) !important;
+  border-color: var(--dnd-border) !important;
+  
+  .ql-stroke {
+    stroke: var(--dnd-text-secondary);
+  }
+  
+  .ql-fill {
+    fill: var(--dnd-text-secondary);
+  }
+  
+  .ql-picker-label {
+    color: var(--dnd-text-secondary);
+  }
+}
+
+.ql-container.ql-snow {
+  background-color: var(--dnd-card-bg) !important;
+  border-color: var(--dnd-border) !important;
+  color: var(--dnd-text-primary) !important;
+}
+
+.ql-editor {
+  color: var(--dnd-text-primary) !important;
+  
+  &.ql-blank::before {
+    color: var(--dnd-text-secondary) !important;
+  }
+}
+
+// Material Dialog styling
+.mat-mdc-dialog-container {
+  --mdc-dialog-container-color: var(--dnd-card-bg) !important;
+  background-color: var(--dnd-card-bg) !important;
+  
+  .mat-mdc-dialog-surface {
+    background-color: var(--dnd-card-bg) !important;
+  }
+}
+
+.mat-mdc-dialog-title {
+  color: var(--dnd-text-primary) !important;
+}
+
+.mat-mdc-dialog-content {
+  color: var(--dnd-text-primary) !important;
+}
+
+.mat-mdc-dialog-actions {
+  padding: 16px 24px !important;
+}
+
+// Dialog overlay
+.cdk-overlay-dark-backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}

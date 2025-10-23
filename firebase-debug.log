@@ -1,0 +1,88 @@
+[debug] [2025-10-22T23:59:07.795Z] ----------------------------------------------------------------------
+[debug] [2025-10-22T23:59:07.796Z] Command:       D:\Program Files\nodejs\node.exe C:\Users\joshv\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-22T23:59:07.797Z] CLI Version:   14.21.0
+[debug] [2025-10-22T23:59:07.797Z] Platform:      win32
+[debug] [2025-10-22T23:59:07.797Z] Node Version:  v22.16.0
+[debug] [2025-10-22T23:59:07.797Z] Time:          Wed Oct 22 2025 20:59:07 GMT-0300 (Brasilia Standard Time)
+[debug] [2025-10-22T23:59:07.797Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\Development\Git\forjados-no-limbo\dnd-adventure
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-22T23:59:20.968Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-22T23:59:20.969Z] > authorizing via signed-in user (joshvicentini@gmail.com)
+[debug] [2025-10-22T23:59:20.969Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:20.969Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:20.970Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/perdidos-no-limbo [none]
+[debug] [2025-10-22T23:59:21.563Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/perdidos-no-limbo 200
+[debug] [2025-10-22T23:59:21.563Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/perdidos-no-limbo {"projectId":"perdidos-no-limbo","projectNumber":"372568785783","displayName":"Perdidos no Limbo","name":"projects/perdidos-no-limbo","resources":{"hostingSite":"perdidos-no-limbo"},"state":"ACTIVE","etag":"1_e6b7a185-22ab-48e8-93fb-f608b89440c6"}
+[info] i  Using project perdidos-no-limbo (Perdidos no Limbo) . 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-10-22T23:59:21.585Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:21.585Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:21.585Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases [none]
+[debug] [2025-10-22T23:59:22.481Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases 200
+[debug] [2025-10-22T23:59:22.481Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases {"databases":[{"name":"projects/perdidos-no-limbo/databases/(default)","uid":"edd407ee-40fa-4ab3-931d-78a92e59aa65","createTime":"2025-10-14T22:46:37.766512Z","updateTime":"2025-10-14T22:46:37.766512Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-10-22T22:59:26.522771Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IPLa49mBuZADMMjZ0vSRpZAD"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-10-22T23:59:24.503Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:24.503Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:24.503Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/perdidos-no-limbo/releases pageSize=10&pageToken=
+[debug] [2025-10-22T23:59:25.826Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/perdidos-no-limbo/releases 200
+[debug] [2025-10-22T23:59:25.826Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/perdidos-no-limbo/releases {"releases":[{"name":"projects/perdidos-no-limbo/releases/cloud.firestore","rulesetName":"projects/perdidos-no-limbo/rulesets/3f2803c5-457f-4a60-ba09-074cf6cff5e1","createTime":"2025-10-14T22:46:42.334563Z","updateTime":"2025-10-14T22:51:15.506890Z"},{"name":"projects/perdidos-no-limbo/releases/firebase.storage/perdidos-no-limbo.firebasestorage.app","rulesetName":"projects/perdidos-no-limbo/rulesets/c7947a31-7207-4c94-8bf6-8222fad2997f","createTime":"2025-10-14T22:48:55.876651Z","updateTime":"2025-10-14T22:51:40.712948Z"}]}
+[debug] [2025-10-22T23:59:25.837Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:25.837Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:25.837Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/perdidos-no-limbo/rulesets/3f2803c5-457f-4a60-ba09-074cf6cff5e1 [none]
+[debug] [2025-10-22T23:59:26.811Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/perdidos-no-limbo/rulesets/3f2803c5-457f-4a60-ba09-074cf6cff5e1 200
+[debug] [2025-10-22T23:59:26.811Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/perdidos-no-limbo/rulesets/3f2803c5-457f-4a60-ba09-074cf6cff5e1 [omitted]
+[info] i  Downloaded the existing Firestore Security Rules from the Firebase console 
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-10-22T23:59:28.685Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:28.685Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:28.685Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:28.685Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:28.685Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-10-22T23:59:28.686Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-10-22T23:59:29.764Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-10-22T23:59:29.764Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2025-10-22T23:59:29.811Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-10-22T23:59:29.811Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/perdidos-no-limbo/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/perdidos-no-limbo/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[info] i  Downloaded the existing Firestore indexes from the Firebase console 
+[info] +  Wrote firestore.rules 
+[info] +  Wrote firestore.indexes.json 
+[info] 
+=== Hosting Setup
+[debug] [2025-10-22T23:59:29.817Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:29.817Z] Checked if tokens are valid: true, expires at: 1761180859317
+[debug] [2025-10-22T23:59:29.817Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/perdidos-no-limbo [none]
+[debug] [2025-10-22T23:59:30.371Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/perdidos-no-limbo 200
+[debug] [2025-10-22T23:59:30.372Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/perdidos-no-limbo {"projectId":"perdidos-no-limbo","projectNumber":"372568785783","displayName":"Perdidos no Limbo","name":"projects/perdidos-no-limbo","resources":{"hostingSite":"perdidos-no-limbo"},"state":"ACTIVE","etag":"1_e6b7a185-22ab-48e8-93fb-f608b89440c6"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
